@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding-top: 45px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  background: radial-gradient(circle at top, #1f3756, #141539);
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 710px;
+  height: 153px;
+  margin: 0 auto;
+  padding: 0 25px 0 30px;
+  border: 3px solid rgb(96, 110, 133);
+  border-radius: 15px;
+}
+
+.logo {
+  width: 160px;
+  margin-top: 4px;
+}
+
+.score {
+  width: 150px;
+  height: 115px;
+  padding-top: 16px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+}
+
+p {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2.5px;
+  color: rgb(42, 70, 192);
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 68px;
+  color: rgb(86, 84, 104);
+}
+
+main {
+  position: relative;
+  width: 476px;
+  height: 430px;
+  margin: 63px auto 0;
+  background: url("images/bg-triangle.svg") no-repeat 82px 92px;
+}
+
+.circle {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+}
+
+.white {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgb(238, 238, 238);
+  box-shadow: inset 0 8px 0 #bec2d3;
+
+}
+.icon {
+  width: 70px ;
+}
+
+.paper {
+  top: 0;
+  left: 0;
+  background: rgb(75, 105, 245);
+  box-shadow: 0 9px 0 rgb(42, 69, 194);
+}
+
+.scissors {
+  top: 0;
+  left: 278px;
+  background: rgb(236, 164, 15);
+  box-shadow: 0 9px 0 rgb(199, 108, 27);
+}
+
+.rock {
+  top: 227px;
+  left: 139px;
+  background: rgb(221, 54, 82);
+  box-shadow: 0 9px 0 rgb(157, 22, 52);
+}
+
+button {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  width: 130px;
+  height: 41px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2.5px;
+  color: white;
+  background: none;
+  border: 1px solid white;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  body { 
+    padding-top: 30px;
+   }
+
+  header {
+    width: 315px;
+    height: 100px;
+    padding: 0 10px 0 20px;
+    border-radius: 6px;
+  }
+
+  .logo { 
+    width: 85px;
+   }
+
+  .score {
+    width: 80px;
+    height: 70px;
+    padding-top: 10px;
+    border-radius: 5px;
+  }
+
+  .score p { 
+    font-size: 10px; 
+    letter-spacing: 1.5px;
+   }
+  .score h1 { 
+    font-size: 40px; 
+    line-height: 45px;
+   }
+
+  main {
+    width: 310px;
+    height: 275px;
+    margin-top: 105px;
+    background-position: 55px 60px;
+    background-size: 205px;
+  }
+
+  .circle { 
+    width: 130px; 
+    height: 125px;
+   }
+  .white { 
+    width: 100px; 
+    height: 100px;
+   }
+  .white img { 
+    width: 45px;
+   }
+  .scissors { 
+    left: 185px;
+   }
+  .rock { 
+    top: 150px; 
+    left: 90px;
+   }
+
+  button {
+    justify-content: flex-end;
+  }
+}
